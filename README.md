@@ -19,7 +19,7 @@
       <ul>
         <li>🤟 <b>ASL</b> (Fluent)</li>
         <li>🇨🇳 <b>Chinese</b> (HSK 4 in progress)</li>
-        <li>🇯🇵 <b>Japanese</b> (N4, studying for N3)</li>
+        <li>🇯🇵 <b>Japanese</b> (N3 in progress)</li>
         <li>🇫🇷 <b>French</b> (A1–A2)</li>
       </ul>
     </td>
